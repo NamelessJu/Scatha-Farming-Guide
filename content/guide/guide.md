@@ -4,6 +4,11 @@
 **<span class="color-yellow">NOTE:</span>** <span class="color-light-purple">♣ Pet Luck</span> works exactly like <span class="color-aqua">✯ Magic Find</span> for pet drops, it <span class="color-red">**doesn't**</span> increase the rarity of dropped pets!  
 Term we use for both stats added together: "<span class="color-blue">Effective Magic Find</span>" *(short: EMF)*
 
+### <span class="color-yellow">SCORPIUS EVENT</span>
+
+You can currently get <span class="color-aqua">+10 ✯ Magic Find</span> for 1h by ripping down posters of the opposing side of Scorpius' trial after choosing a side in the Security Hall!  
+This event lasts until 2026-12-08 00:00:00 UTC.
+
 ### <img class="icon" src="assets/guide/icons/divans_helmet.webp"/> Armors:
 
 - New tunnel: [Armor of Divan](https://hypixelskyblock.minecraft.wiki/w/Armor_of_Divan) *(<span class="color-red">+10 ♨ Heat Resistance</span> per piece = <span class="color-red">+40 ♨ Heat Resistance</span> for whole set)*
