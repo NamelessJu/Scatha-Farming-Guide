@@ -1,9 +1,6 @@
 
 ## Setup
 
-**<span class="color-yellow">NOTE:</span>** <span class="color-light-purple">♣ Pet Luck</span> works exactly like <span class="color-aqua">✯ Magic Find</span> for pet drops, it <span class="color-red">**doesn't**</span> increase the rarity of dropped pets!  
-Term we use for both stats added together: "<span class="color-blue">Effective Magic Find</span>" *(short: EMF)*
-
 ### <span class="color-yellow">SCORPIUS EVENT</span>
 
 You can currently get <span class="color-aqua">+10 ✯ Magic Find</span> for 1h by ripping down posters of the opposing side of Scorpius' trial after choosing a side in the Security Hall!  
@@ -32,21 +29,9 @@ Your mining tool/setup should grant you at least 1,500 Mining Speed, as that's t
 
 ### <img class="icon-pixelart" src="assets/guide/icons/hyperion.png"> Weapon:
 
-Any weapon with:
-- [Chimera](https://hypixelskyblock.minecraft.wiki/w/Chimera) ultimate enchantment *(<span class="color-dark-green">copies <span class="stats-progression">20-</span>100% of your pet's stats</span>)*
-- [Looting](https://hypixelskyblock.minecraft.wiki/w/Looting) enchantment *(<span class="color-aqua">+<span class="stats-progression">2.5-</span>25 ✯</span>)*
+Any weapon with: [Looting](https://hypixelskyblock.minecraft.wiki/w/Looting) enchantment *(<span class="color-aqua">+<span class="stats-progression">2.5-</span>25 ✯</span>)*
 
 ### <img class="icon" src="assets/guide/icons/endermite_pet.webp"> Pets:
-
-#### EMF pet:  
-Any rarity [Endermite Pet](https://hypixelskyblock.minecraft.wiki/w/Endermite_Pet) *(<span class="color-light-purple">+<span class="stats-progression">0.1-</span>10 ♣</span>)*  
-With *(one of)*:
-1. [Hephaestus Urn](https://hypixelskyblock.minecraft.wiki/w/Hephaestus_Urn) *(<span class="color-light-purple">+10 ♣</span>)*
-1. [Cretan Urn](https://hypixelskyblock.minecraft.wiki/w/Cretan_Urn) *(<span class="color-light-purple">+5 ♣</span>)*
-1. [Hephaestus Relic](https://hypixelskyblock.minecraft.wiki/w/Hephaestus_Relic) *(<span class="color-dark-green">increases pet stats by 50%</span>)*
-1. [Minos Relic](https://hypixelskyblock.minecraft.wiki/w/Minos_Relic) *(<span class="color-dark-green">increases pet stats by 33.3%</span>)*
-
-#### Mining pets:
 
 - New tunnel: Legendary [Bal Pet](https://hypixelskyblock.minecraft.wiki/w/Bal_Pet) *(<span class="color-red">+<span class="stats-progression">1.5-</span>150 ♨ Heat Resistance</span>)*  
   *Can additionally be used for reducing heat by 4 per mob killed*
@@ -59,7 +44,6 @@ With *(one of)*:
 - [Pulse Ring](https://hypixelskyblock.minecraft.wiki/w/Pulse_Ring) *(<span class="color-aqua">+<span class="stats-progression">0.5-</span>2 ✯</span>)*
 - [Anguish Artifact](https://hypixelskyblock.minecraft.wiki/w/Anguish_Artifact) *(<span class="color-aqua">+1.5 ✯</span>)*
 - Legendary/Mythic [Beastslayer's Codex](https://hypixelskyblock.minecraft.wiki/w/Beastslayer%27s_Codex) *(<span class="color-light-purple">+<span class="stats-progression">1-</span>2 ❃ Tracking</span>, <span class="color-aqua">+<span class="stats-progression">0-</span>1 ✯</span>)*
-- [Jacobus Register](https://hypixelskyblock.minecraft.wiki/w/Jacobus_Register) *(<span class="color-light-purple">+1 ♣</span>)*
 - [Future Calories Talisman](https://hypixelskyblock.minecraft.wiki/w/Future_Calories_Talisman) *(<span class="color-light-purple">+0.5 ❃ Tracking</span>)*
 
 ### <img class="icon" src="assets/guide/icons/cinderbat_shard.webp"> Attributes:
@@ -97,7 +81,6 @@ For increased passive money:
 
 #### Permanent:
 - [Stoneworm Bestiary](https://hypixelskyblock.minecraft.wiki/w/Bestiary#Crystal_Hollows) level *(250 worm kills for max; <span class="color-aqua">+<span class="stats-progression">3-</span>45 ✯</span>)*
-- [Taming](https://hypixelskyblock.minecraft.wiki/w/Taming) skill level *(<span class="color-light-purple">+<span class="stats-progression">1-</span>60 ♣</span>)*
 - [Combat](https://hypixelskyblock.minecraft.wiki/w/Combat) skill level *(<span class="color-aqua">+<span class="stats-progression">0.1-</span>20 ✯</span>)*
 - Magic Find [Account Upgrade](https://hypixelskyblock.minecraft.wiki/w/Account_%26_Profile_Upgrades) *(<span class="color-aqua">+<span class="stats-progression">1-</span>5 ✯</span>)*
 - [Pet Score](https://hypixelskyblock.minecraft.wiki/w/Pets#Pet_Score) *(<span class="color-aqua">+<span class="stats-progression">1-</span>13 ✯</span>)*
@@ -114,24 +97,21 @@ For increased passive money:
   - [Dusty Bisque](https://hypixelskyblock.minecraft.wiki/w/Dusty_Bisque) *(<span class="color-aqua">+1 ✯</span> on ⛨ Shielded mobs)*
 
 #### Temporary:
-- [God Potion](https://hypixelskyblock.minecraft.wiki/w/God_Potion) *(<span class="color-aqua">+10 ✯</span>, <span class="color-light-purple">+20 ♣</span>)*
-  *(Includes: [Magic Find Potion](https://hypixelskyblock.minecraft.wiki/w/Magic_Find_Potion), [Pet Luck IV Potion](https://hypixelskyblock.minecraft.wiki/w/Pet_Luck_Potion))*
+- [God Potion](https://hypixelskyblock.minecraft.wiki/w/God_Potion) *(or: [Magic Find Potion](https://hypixelskyblock.minecraft.wiki/w/Magic_Find_Potion))* *(<span class="color-aqua">+10 ✯</span>)*
 - Mixins:
   - [Scatha-in-a-Bottle](https://hypixelskyblock.minecraft.wiki/w/Scatha-in-a-Bottle) *(<span class="color-light-purple">+20 ❃ Tracking</span> towards Scathas)*  
     *Note: Putting a Scatha into a Nothing-in-a-Bottle does NOT count as a kill and therefore doesn't grant you any of the Scatha drops!*
-  - [Hot Chocolate Mixin](https://hypixelskyblock.minecraft.wiki/w/Hot_Chocolate_Mixin) *(<span class="color-light-purple">+15 ♣</span>)*
   - [Celestial Mason Jar](https://hypixelskyblock.minecraft.wiki/w/Celestial_Mason_Jar) *(<span class="color-aqua">+1 ✯</span>, <span class="color-light-purple">+5 ❃ Tracking</span>)*
 - [Booster Cookie](https://hypixelskyblock.minecraft.wiki/w/Booster_Cookie) *(<span class="color-aqua">+10 ✯</span>)*
 - [Beacon](https://hypixelskyblock.minecraft.wiki/w/Beacon) with [Scorched Power Crystal](https://hypixelskyblock.minecraft.wiki/w/Scorched_Power_Crystal) *(<span class="color-light-purple">+<span class="stats-progression">0.5-</span>3 ❃ Tracking</span>)*
   *The Magic Find buff would be less useful here on average*
 - [Century Cakes](https://hypixelskyblock.minecraft.wiki/w/Century_Cakes):
   - Century Cake of the Next Dungeon Floor *(<span class="color-aqua">+1 ✯</span>)*
-  - Streamer's Century Cake *(<span class="color-light-purple">+1 ♣</span>)*
   - Hephaestus' Century Cake *(<span class="color-light-purple">+1 ❃ Tracking</span>)*
 - [Extremely Real Shuriken](https://hypixelskyblock.minecraft.wiki/w/Extremely_Real_Shuriken) *(<span class="color-aqua">+5 ✯</span>)*  
   *More info [below](#guide/shuriken), whether these are worth using depends on the current prices of Scatha pets and Shuriken!*
 - Mayor perks:
-  - [Jerry](https://hypixelskyblock.minecraft.wiki/w/Candidate_Jerry)'s "Statspocalypse": <span class="color-dark-green">Increases Magic Find, Pet Luck and Tracking by 10%</span>
+  - [Jerry](https://hypixelskyblock.minecraft.wiki/w/Candidate_Jerry)'s "Statspocalypse": <span class="color-dark-green">Increases Magic Find and Tracking by 10%</span>
   - [Aatrox](https://hypixelskyblock.minecraft.wiki/w/Aatrox)' "Pathfinder": <span class="color-aqua">+20 ✯</span>
   - [Diana](https://hypixelskyblock.minecraft.wiki/w/Diana)'s "Huntress' Intuition": <span class="color-light-purple">+10 ❃ Tracking</span>
 
