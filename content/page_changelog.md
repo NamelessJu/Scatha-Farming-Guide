@@ -1,4 +1,12 @@
 <details>
+<summary>2026-12-08</summary>
+
+adjusted calculators to use the updated drop chance & removed Pet Luck to match the Pet Luck rework update
+</details>
+
+
+
+<details>
 <summary>2026-11-18</summary>
 
 adjusted calculators to use the updated drop chances & shuriken Magic Find values from the Magic Find Rework update

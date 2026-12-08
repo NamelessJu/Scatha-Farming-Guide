@@ -1,6 +1,22 @@
 <details>
 <summary>
     <div>
+        Hypixel SkyBlock 0.28 <em>(Pet Luck Rework & more)</em><br>
+        <span class="changelog-subtitle">2026-12-08</span>
+    </div>
+</summary>
+
+- Pet Luck no longer exists, making all items that had it useless for Scatha farming
+- Scatha pets now only drop as common rarity with a base chance of 0.75%
+
+[Full SkyBlock Patch Notes](https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/)
+</details>
+
+
+
+<details>
+<summary>
+    <div>
         Hypixel SkyBlock 0.27.3 <em>(Magic Find Rework)</em><br>
         <span class="changelog-subtitle">2026-11-18</span>
     </div>
