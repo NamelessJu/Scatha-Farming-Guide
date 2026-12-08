@@ -1,11 +1,6 @@
 
 ## Setup
 
-### <span class="color-yellow">SCORPIUS EVENT</span>
-
-You can currently get <span class="color-aqua">+10 ✯ Magic Find</span> for 1h by ripping down posters of the opposing side of Scorpius' trial after choosing a side in the Security Hall!  
-This event lasts until 2026-12-08 00:00:00 UTC.
-
 ### <img class="icon" src="assets/guide/icons/divans_helmet.webp"/> Armors:
 
 - New tunnel: [Armor of Divan](https://hypixelskyblock.minecraft.wiki/w/Armor_of_Divan) *(<span class="color-red">+10 ♨ Heat Resistance</span> per piece = <span class="color-red">+40 ♨ Heat Resistance</span> for whole set)*
