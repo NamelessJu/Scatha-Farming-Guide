@@ -31,7 +31,7 @@ Your mining tool/setup should grant you at least 1,500 Mining Speed, as that's t
 
 Any weapon with: [Looting](https://hypixelskyblock.minecraft.wiki/w/Looting) enchantment *(<span class="color-aqua">+<span class="stats-progression">2.5-</span>25 ✯</span>)*
 
-### <img class="icon" src="assets/guide/icons/endermite_pet.webp"> Pets:
+### <img class="icon" src="assets/guide/icons/bal_pet.webp"> Pets:
 
 - New tunnel: Legendary [Bal Pet](https://hypixelskyblock.minecraft.wiki/w/Bal_Pet) *(<span class="color-red">+<span class="stats-progression">1.5-</span>150 ♨ Heat Resistance</span>)*  
   *Can additionally be used for reducing heat by 4 per mob killed*
